@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>عباقرة العربية | الطلاب</title>
+<link rel="stylesheet" href="../shared.css">
+</head>
+<body>
+<header><h1>عباقرة العربية</h1><p>مغامرة اللغة العربية — موقع الطلاب</p></header>
+<main>
+<section class="panel" id="join">
+<h2>أهلًا بكم في رحلة عباقرة العربية</h2><p class="muted">كوّنوا فريقكم، ركّزوا في المهمات، وثبّتوا إجاباتكم قبل الانتقال. بالتوفيق يا أبطال اللغة!</p>
+<div class="grid">
+<label>اسم الفريق<input id="teamName" placeholder="مثال: فرسان اللغة"></label>
+<label>رقم المجموعة<input id="groupName" placeholder="مثال: المجموعة 1"></label>
+<label>المدرسة أو الصف<input id="className" placeholder="مثال: الصف التاسع"></label>
+<label>اسم قائد الفريق<input id="leader" placeholder="اسم القائد"></label>
+<label class="wide">أسماء الطلاب المشاركين<textarea id="members" placeholder="اكتبوا أسماء أعضاء الفريق، كل اسم في سطر"></textarea></label>
+<label class="wide">رمز الدخول الذي أعطتكم إياه المعلمة<input id="teamCode" placeholder="رمز الفريق"></label>
+</div>
+<button id="startBtn">حفظ البيانات والبدء</button><p class="muted" id="joinMsg"></p>
+</section>
+<section class="panel hidden" id="game">
+<div class="topline"><span id="teamLabel"></span><span id="progress"></span></div>
+<h2 id="taskTitle"></h2><p id="taskPrompt"></p>
+<div id="taskArea"></div>
+<details class="hint"><summary>تلميح للمهمة</summary><p id="hintText"></p></details>
+<button id="sendBtn">تثبيت الإجابة والانتقال</button>
+<p class="muted" id="taskMsg">تذكير: بعد تثبيت الإجابة لن تتمكنوا من تعديلها، ولن تظهر صحة الإجابة أثناء المسابقة.</p>
+</section>
+<section class="panel hidden" id="podcast">
+<h2>استوديو البودكاست</h2><p class="muted">وصلتم إلى المحطة الأخيرة! اجمعوا أفكاركم وقدّموا حلقة تعبّر عن جمال العربية وما اكتشفتموه.</p>
+<p>سجّلوا حلقة قصيرة عن اللغة العربية وما تعلمتموه خلال المهمات، ثم أرسلوها.</p>
+<button id="recordBtn">بدء التسجيل</button> <button id="stopBtn" disabled>إيقاف التسجيل</button>
+<p id="recordStatus" class="muted"></p>
+<audio id="preview" controls class="hidden"></audio>
+<label>أو اختاروا ملفًا صوتيًا جاهزًا<input id="audioFile" type="file" accept="audio/*"></label>
+<button id="uploadBtn">تسليم البودكاست</button><p id="podcastMsg" class="muted"></p>
+</section>
+</main>
+<footer>لن تظهر صحة الإجابات إلا عند إعلان النتائج.</footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="../config.js"></script>
+<script src="student.js"></script>
+</body></html>

@@ -1,0 +1,6 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>عباقرة العربية | الإدارة</title><link rel="stylesheet" href="../shared.css"></head>
+<body><header><h1>عباقرة العربية</h1><p>لوحة المعلمة والإدارة</p></header><main>
+<section class="panel" id="login"><h2>مرحبًا بكِ في لوحة إدارة المسابقة</h2><p class="muted">مساحة خاصة لمتابعة الفرق ومراجعة الإجابات والاستماع إلى حلقات البودكاست.</p><label>البريد الإلكتروني<input id="email" type="email"></label><label>كلمة المرور<input id="password" type="password"></label><button id="loginBtn">دخول</button><p id="loginMsg" class="muted"></p></section>
+<section class="panel hidden" id="dashboard"><div class="topline"><h2>الفرق المشاركة</h2><button id="logoutBtn" class="secondary">تسجيل الخروج</button></div><p class="muted">تظهر الإجابات والتصحيح هنا فقط. لا تظهر صحة الإجابات للطلاب أثناء المسابقة.</p><div id="teams"></div></section>
+</main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="../config.js"></script><script src="admin.js"></script></body></html>
